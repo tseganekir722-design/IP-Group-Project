@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your personalized career dashboard.">
+  <title>Student Dashboard | CareerPath AI</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body class="page">
+  <div class="app-layout">
+    <aside class="app-sidebar" aria-label="Student navigation">
+      <a class="sidebar-logo" href="../index.html"><img class="sidebar-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="sidebar-logo-text">CareerPath AI</span></a>
+      <nav class="sidebar-nav" aria-label="Dashboard sections">
+      <ul class="sidebar-links">
+        <li class="sidebar-item"><a class="sidebar-link sidebar-link-active" href="dashboard.html" aria-current="page">Dashboard</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="career-guidance.html">Career Guidance</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="jobs.html">Job Opportunities</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="internships.html">Internships</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="skill-analysis.html">Skill Gap Analysis</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="learning-roadmap.html">Learning Roadmap</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="applications.html">Applications</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="profile.html">Profile</a></li>
+      </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a class="sidebar-link" href="../index.html">Back to Home</a>
+        <a class="sidebar-link sidebar-link-logout" href="login.html">Log Out</a>
+      </div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar">
+        <h1 class="app-page-title">Student Dashboard</h1>
+        <div class="topbar-user">
+          <img class="topbar-avatar" src="../assets/images/avatar-placeholder.png" alt="Profile photo of Hana Tesfaye (sample student)">
+          <span class="topbar-user-name">Hana Tesfaye</span>
+        </div>
+      </header>
+      <main class="app-main">
+        <section class="dashboard-welcome" aria-labelledby="welcome-title">
+          <h2 class="welcome-title" id="welcome-title">Welcome back, Hana!</h2>
+          <p class="welcome-text">Here is your career progress overview. You have 3 new job matches and 2 internship deadlines this week.</p>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="dashboard-card profile-summary" aria-labelledby="profile-summary-title">
+            <h2 class="card-title" id="profile-summary-title">Profile summary</h2>
+            <img class="profile-summary-photo" src="../assets/images/avatar-placeholder.png" alt="Profile photo of Hana Tesfaye (sample student)">
+            <dl class="profile-summary-details">
+              <div><dt>Name</dt><dd>Hana Tesfaye</dd></div>
+              <div><dt>University</dt><dd>Addis Ababa University</dd></div>
+              <div><dt>Department</dt><dd>Software Engineering</dd></div>
+              <div><dt>Academic year</dt><dd>4th Year</dd></div>
+              <div><dt>Career goal</dt><dd>Frontend Developer</dd></div>
+            </dl>
+            <a class="card-link" href="profile.html">View full profile</a>
+          </section>
+
+          <section class="dashboard-card profile-completion" aria-labelledby="completion-title">
+            <h2 class="card-title" id="completion-title">Profile completion</h2>
+            <label class="progress-label" for="profile-progress">Your profile is 75% complete</label>
+            <progress class="progress-bar" id="profile-progress" value="75" max="100">75%</progress>
+            <ul class="completion-checklist">
+              <li class="checklist-item checklist-done">Basic information added</li>
+              <li class="checklist-item checklist-done">Technical skills added</li>
+              <li class="checklist-item checklist-done">Career interests selected</li>
+              <li class="checklist-item checklist-pending">Add certifications</li>
+              <li class="checklist-item checklist-pending">Add a project</li>
+            </ul>
+          </section>
+
+          <section class="dashboard-card career-readiness" aria-labelledby="readiness-title">
+            <h2 class="card-title" id="readiness-title">Career readiness summary</h2>
+            <p class="readiness-score"><strong>68%</strong> ready for <em>Frontend Developer</em> (sample value)</p>
+            <meter class="readiness-meter" min="0" max="100" low="40" high="75" optimum="90" value="68">68%</meter>
+            <dl class="readiness-details">
+              <div><dt>Skills matched</dt><dd>7 of 11</dd></div>
+              <div><dt>Skills to develop</dt><dd>4</dd></div>
+              <div><dt>Roadmap progress</dt><dd>Step 3 of 6</dd></div>
+            </dl>
+            <a class="card-link" href="skill-analysis.html">View skill gap analysis</a>
+          </section>
+        </div>
+
+        <section class="dashboard-section recommended-careers" aria-labelledby="careers-title">
+          <h2 class="section-title" id="careers-title">Recommended career paths</h2>
+          <div class="career-grid">
+            <article class="career-card"><h3 class="career-title">Frontend Developer</h3><p class="match-badge">91% match</p><p class="career-text">Build user interfaces for web applications.</p></article>
+            <article class="career-card"><h3 class="career-title">UI/UX Designer</h3><p class="match-badge">84% match</p><p class="career-text">Design intuitive, user-centered digital products.</p></article>
+            <article class="career-card"><h3 class="career-title">Full-Stack Developer</h3><p class="match-badge">78% match</p><p class="career-text">Work across frontend and backend systems.</p></article>
+          </div>
+          <a class="section-link" href="career-guidance.html">Explore career guidance</a>
+        </section>
+
+        <section class="dashboard-section recommended-jobs" aria-labelledby="dash-jobs-title">
+          <h2 class="section-title" id="dash-jobs-title">Recommended jobs</h2>
+          <ul class="compact-list">
+            <li class="compact-item"><span class="compact-title">Junior Software Developer</span> <span class="compact-org">Nova Tech Solutions (sample)</span> <span class="compact-location">Addis Ababa (Hybrid)</span> <span class="match-badge">92% match</span></li><li class="compact-item"><span class="compact-title">Software Engineering Graduate Trainee</span> <span class="compact-org">BlueBridge Systems (sample)</span> <span class="compact-location">Remote</span> <span class="match-badge">88% match</span></li><li class="compact-item"><span class="compact-title">Frontend Developer</span> <span class="compact-org">Pixel Harbor Studio (sample)</span> <span class="compact-location">Bahir Dar (On-site)</span> <span class="match-badge">85% match</span></li>
+          </ul>
+          <a class="section-link" href="jobs.html">View all jobs</a>
+        </section>
+
+        <section class="dashboard-section recommended-internships" aria-labelledby="dash-int-title">
+          <h2 class="section-title" id="dash-int-title">Recommended internships</h2>
+          <ul class="compact-list">
+            <li class="compact-item"><span class="compact-title">Frontend Developer Intern</span> <span class="compact-org">Pixel Harbor Studio (sample)</span> <span class="compact-deadline">Deadline: December 15, 2026</span> <span class="match-badge">94% match</span></li><li class="compact-item"><span class="compact-title">UI/UX Design Intern</span> <span class="compact-org">Canvas Lab Design (sample)</span> <span class="compact-deadline">Deadline: December 20, 2026</span> <span class="match-badge">89% match</span></li><li class="compact-item"><span class="compact-title">Data Analyst Intern</span> <span class="compact-org">Insight Metrics Ltd (sample)</span> <span class="compact-deadline">Deadline: January 5, 2027</span> <span class="match-badge">83% match</span></li>
+          </ul>
+          <a class="section-link" href="internships.html">View all internships</a>
+        </section>
+
+        <section class="dashboard-section skill-progress" aria-labelledby="skill-progress-title">
+          <h2 class="section-title" id="skill-progress-title">Skill development progress</h2>
+          <ul class="skill-progress-list">
+            <li class="skill-progress-item"><label class="skill-progress-label" for="sp-html">HTML &amp; CSS</label><progress class="progress-bar" id="sp-html" value="90" max="100">90%</progress><span class="skill-progress-value">90%</span></li><li class="skill-progress-item"><label class="skill-progress-label" for="sp-js">JavaScript</label><progress class="progress-bar" id="sp-js" value="70" max="100">70%</progress><span class="skill-progress-value">70%</span></li><li class="skill-progress-item"><label class="skill-progress-label" for="sp-react">React</label><progress class="progress-bar" id="sp-react" value="40" max="100">40%</progress><span class="skill-progress-value">40%</span></li><li class="skill-progress-item"><label class="skill-progress-label" for="sp-git">Git &amp; GitHub</label><progress class="progress-bar" id="sp-git" value="65" max="100">65%</progress><span class="skill-progress-value">65%</span></li><li class="skill-progress-item"><label class="skill-progress-label" for="sp-testing">Frontend Testing</label><progress class="progress-bar" id="sp-testing" value="20" max="100">20%</progress><span class="skill-progress-value">20%</span></li>
+          </ul>
+          <a class="section-link" href="learning-roadmap.html">Continue learning roadmap</a>
+        </section>
+
+        <section class="dashboard-section recent-activity" aria-labelledby="activity-title">
+          <h2 class="section-title" id="activity-title">Recent application activities</h2>
+          <ol class="activity-list">
+            <li class="activity-item"><time class="activity-date" datetime="2026-11-05">Nov 5, 2026</time> <span class="activity-text">Interview invitation received for <strong>Frontend Developer Intern</strong> at Pixel Harbor Studio (sample).</span></li>
+            <li class="activity-item"><time class="activity-date" datetime="2026-11-02">Nov 2, 2026</time> <span class="activity-text">Applied for <strong>UI/UX Design Intern</strong> at Canvas Lab Design (sample).</span></li>
+            <li class="activity-item"><time class="activity-date" datetime="2026-10-28">Oct 28, 2026</time> <span class="activity-text">Application for <strong>Junior Software Developer</strong> moved to review.</span></li>
+          </ol>
+          <a class="section-link" href="applications.html">View all applications</a>
+        </section>
+
+        <section class="dashboard-section quick-actions" aria-labelledby="quick-title">
+          <h2 class="section-title" id="quick-title">Quick actions</h2>
+          <ul class="quick-action-list">
+            <li><a class="quick-action-link" href="career-guidance.html">Take career assessment</a></li>
+            <li><a class="quick-action-link" href="jobs.html">Search jobs</a></li>
+            <li><a class="quick-action-link" href="internships.html">Find internships</a></li>
+            <li><a class="quick-action-link" href="skill-analysis.html">Analyze skill gaps</a></li>
+            <li><a class="quick-action-link" href="profile.html">Update profile</a></li>
+          </ul>
+        </section>
+      </main>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-logo">CareerPath AI</h2>
+        <p class="footer-tagline">AI-Powered Career Guidance, Job and Internship Matching System for University Students.</p>
+      </section>
+      <nav class="footer-nav" aria-label="Platform links">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/career-guidance.html">Career Guidance</a></li>
+          <li><a href="../pages/jobs.html">Job Opportunities</a></li>
+          <li><a href="../pages/internships.html">Internships</a></li>
+          <li><a href="../pages/skill-analysis.html">Skill Gap Analysis</a></li>
+          <li><a href="../pages/learning-roadmap.html">Learning Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Account links">
+        <h3 class="footer-heading">Account</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/login.html">Login</a></li>
+          <li><a href="../pages/register.html">Register</a></li>
+          <li><a href="../pages/dashboard.html">Dashboard</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
+  </footer>
+    </div>
+  </div>
+</body>
+</html>
