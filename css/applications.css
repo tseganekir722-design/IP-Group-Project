@@ -1,0 +1,9 @@
+/* CareerPath AI — page-specific styles for applications.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== Applications ===== */
+.application-tracking { overflow-x: auto; }
+.history-item { display: flex; gap: 16px; }
+.history-date { flex: 0 0 130px; }
+.application-cta { text-align: center; }
+
