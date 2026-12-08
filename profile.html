@@ -5,8 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="View and edit your student profile.">
   <title>Student Profile | CareerPath AI</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/profile.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/footer.css">
 </head>
 <body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="app-layout">
     <aside class="app-sidebar" aria-label="Student navigation">
       <a class="sidebar-logo" href="../index.html"><img class="sidebar-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="sidebar-logo-text">CareerPath AI</span></a>
@@ -35,7 +41,7 @@
           <span class="topbar-user-name">Hana Tesfaye</span>
         </div>
       </header>
-      <main class="app-main">
+      <main class="app-main" id="main-content">
         <section class="profile-header" aria-labelledby="profile-name">
           <figure class="profile-photo-wrapper">
             <img class="profile-photo" src="../assets/images/avatar-placeholder.png" alt="Profile photo placeholder for Hana Tesfaye">
@@ -92,33 +98,34 @@
 
         <section class="profile-section edit-profile" id="edit-profile" aria-labelledby="edit-title">
           <h2 class="section-title" id="edit-title">Edit profile</h2>
-          <form class="edit-profile-form" action="#" method="post">
+          <p class="demo-note" id="demo-form-note">Static demonstration only. No account is created, no data is saved, and no reset email is sent. Use example details, not your real password.</p>
+      <form class="edit-profile-form" action="profile.html" method="get">
             <fieldset class="form-section">
               <legend class="form-section-title">Personal information</legend>
-              <div class="form-group"><label class="form-label" for="ep-photo">Profile photo</label><input class="form-input" type="file" id="ep-photo" name="photo" accept="image/*"></div>
-              <div class="form-group"><label class="form-label" for="ep-name">Full name</label><input class="form-input" type="text" id="ep-name" name="fullName" value="Hana Tesfaye" autocomplete="name"></div>
-              <div class="form-group"><label class="form-label" for="ep-email">Email address</label><input class="form-input" type="email" id="ep-email" name="email" value="hana.tesfaye@example.edu" autocomplete="email"></div>
+              <div class="form-group"><label class="form-label" for="ep-photo">Profile photo</label><input class="form-input" type="file" id="ep-photo" accept="image/*"></div>
+              <div class="form-group"><label class="form-label" for="ep-name">Full name</label><input class="form-input" type="text" id="ep-name" value="Hana Tesfaye" autocomplete="name"></div>
+              <div class="form-group"><label class="form-label" for="ep-email">Email address</label><input class="form-input" type="email" id="ep-email" value="hana.tesfaye@example.edu" autocomplete="email"></div>
             </fieldset>
             <fieldset class="form-section">
               <legend class="form-section-title">Academic information</legend>
-              <div class="form-group"><label class="form-label" for="ep-university">University</label><input class="form-input" type="text" id="ep-university" name="university" value="Addis Ababa University"></div>
-              <div class="form-group"><label class="form-label" for="ep-department">Department</label><input class="form-input" type="text" id="ep-department" name="department" value="Software Engineering"></div>
+              <div class="form-group"><label class="form-label" for="ep-university">University</label><input class="form-input" type="text" id="ep-university" value="Addis Ababa University"></div>
+              <div class="form-group"><label class="form-label" for="ep-department">Department</label><input class="form-input" type="text" id="ep-department" value="Software Engineering"></div>
               <div class="form-row">
-                <div class="form-group"><label class="form-label" for="ep-year">Academic year</label><select class="form-select" id="ep-year" name="academicYear"><option value="1st-year">1st Year</option><option value="2nd-year">2nd Year</option><option value="3rd-year">3rd Year</option><option value="4th-year" selected>4th Year</option><option value="5th-year">5th Year</option><option value="graduate">Graduate</option></select></div>
-                <div class="form-group"><label class="form-label" for="ep-grad">Expected graduation year</label><input class="form-input" type="number" id="ep-grad" name="graduationYear" value="2027" min="2026" max="2032"></div>
+                <div class="form-group"><label class="form-label" for="ep-year">Academic year</label><select class="form-select" id="ep-year"><option value="1st-year">1st Year</option><option value="2nd-year">2nd Year</option><option value="3rd-year">3rd Year</option><option value="4th-year" selected>4th Year</option><option value="5th-year">5th Year</option><option value="graduate">Graduate</option></select></div>
+                <div class="form-group"><label class="form-label" for="ep-grad">Expected graduation year</label><input class="form-input" type="number" id="ep-grad" value="2027" min="2026" max="2032"></div>
               </div>
             </fieldset>
             <fieldset class="form-section">
               <legend class="form-section-title">Skills, certifications and experience</legend>
-              <div class="form-group"><label class="form-label" for="ep-tech">Technical skills</label><textarea class="form-textarea" id="ep-tech" name="technicalSkills" rows="2">HTML, CSS, JavaScript, React (basic), Java, SQL, Git &amp; GitHub, Figma</textarea></div>
-              <div class="form-group"><label class="form-label" for="ep-soft">Soft skills</label><textarea class="form-textarea" id="ep-soft" name="softSkills" rows="2">Communication, Teamwork, Problem Solving, Time Management, Presentation</textarea></div>
-              <div class="form-group"><label class="form-label" for="ep-certs">Certifications</label><textarea class="form-textarea" id="ep-certs" name="certifications" rows="2">Responsive Web Design Certificate; Introduction to Data Analysis</textarea></div>
-              <div class="form-group"><label class="form-label" for="ep-projects">Projects and experience</label><textarea class="form-textarea" id="ep-projects" name="projects" rows="3">Campus Library Management System; Personal Portfolio Website; Student Volunteer, Tech Club</textarea></div>
+              <div class="form-group"><label class="form-label" for="ep-tech">Technical skills</label><textarea class="form-textarea" id="ep-tech" rows="2">HTML, CSS, JavaScript, React (basic), Java, SQL, Git &amp; GitHub, Figma</textarea></div>
+              <div class="form-group"><label class="form-label" for="ep-soft">Soft skills</label><textarea class="form-textarea" id="ep-soft" rows="2">Communication, Teamwork, Problem Solving, Time Management, Presentation</textarea></div>
+              <div class="form-group"><label class="form-label" for="ep-certs">Certifications</label><textarea class="form-textarea" id="ep-certs" rows="2">Responsive Web Design Certificate; Introduction to Data Analysis</textarea></div>
+              <div class="form-group"><label class="form-label" for="ep-projects">Projects and experience</label><textarea class="form-textarea" id="ep-projects" rows="3">Campus Library Management System; Personal Portfolio Website; Student Volunteer, Tech Club</textarea></div>
             </fieldset>
             <fieldset class="form-section">
               <legend class="form-section-title">Career interests and goals</legend>
-              <div class="form-group"><label class="form-label" for="ep-interests">Career interests</label><input class="form-input" type="text" id="ep-interests" name="interests" value="Web Development, UI/UX Design, Data Analytics"></div>
-              <div class="form-group"><label class="form-label" for="ep-goals">Career goals</label><textarea class="form-textarea" id="ep-goals" name="goals" rows="3">Become a frontend developer at a product-focused technology company within one year of graduation.</textarea></div>
+              <div class="form-group"><label class="form-label" for="ep-interests">Career interests</label><input class="form-input" type="text" id="ep-interests" value="Web Development, UI/UX Design, Data Analytics"></div>
+              <div class="form-group"><label class="form-label" for="ep-goals">Career goals</label><textarea class="form-textarea" id="ep-goals" rows="3">Become a frontend developer at a product-focused technology company within one year of graduation.</textarea></div>
             </fieldset>
             <div class="form-actions">
               <button class="button button-primary" type="submit">Save Changes</button>
@@ -127,6 +134,9 @@
           </form>
         </section>
       </main>
+
+    </div>
+  </div>
   <footer class="site-footer">
     <div class="footer-grid">
       <section class="footer-brand">
@@ -152,19 +162,17 @@
           <li><a href="../pages/profile.html">Profile</a></li>
         </ul>
       </nav>
-      <nav class="footer-nav" aria-label="Project links">
-        <h3 class="footer-heading">Project</h3>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
         <ul class="footer-links">
-          <li><a href="../pages/about.html">About the Project</a></li>
+          <li><a href="../pages/about.html">About Us</a></li>
           <li><a href="../index.html#features">Features</a></li>
-          <li><a href="mailto:team@example.edu">Contact the Team</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
         </ul>
       </nav>
     </div>
     <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
-    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI &mdash; University Software Engineering Project.</small></p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
   </footer>
-    </div>
-  </div>
 </body>
 </html>
