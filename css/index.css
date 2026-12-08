@@ -1,0 +1,52 @@
+/* CareerPath AI — page-specific styles for index.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== Home page ===== */
+.hero { display: flex; align-items: center; gap: 48px; padding-top: 70px; }
+.hero-content { flex: 1 1 55%; }
+.hero-media { flex: 1 1 45%; }
+.hero-title { font-size: 46px; margin: 18px 0; }
+.hero-description { font-size: 18px; color: var(--muted); }
+.hero-image { display: block; border-radius: 18px; box-shadow: 0 24px 50px rgba(19, 35, 91, 0.25); }
+.intro-section { display: flex; align-items: center; gap: 40px; }
+.intro-image { flex: 0 0 42%; width: 42%; height: 320px; object-fit: cover; border-radius: 18px; }
+.intro-text { flex: 1; }
+.steps-list { display: flex; flex-wrap: wrap; gap: 18px; }
+.step-item { flex: 1 1 230px; background-color: var(--surface); border-radius: 14px; border-top: 5px solid var(--violet); padding: 22px; box-shadow: 0 4px 14px rgba(19, 35, 91, 0.06); }
+.step-title { font-size: 18px; }
+.step-text { color: var(--muted); margin: 0; }
+.features-grid, .testimonials-grid, .job-grid, .internship-grid { display: flex; flex-wrap: wrap; gap: 20px; }
+.feature-card { flex: 1 1 300px; background-color: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; }
+.feature-card:hover { border-color: var(--violet); box-shadow: 0 10px 28px rgba(108, 76, 224, 0.15); }
+.feature-icon { width: 52px; height: 52px; padding: 10px; background-color: var(--violet-soft); border-radius: 12px; margin-bottom: 14px; }
+.feature-title { font-size: 19px; }
+.feature-text { color: var(--muted); }
+.feature-link { margin-top: auto; color: var(--violet); font-weight: 700; text-decoration: none; }
+.feature-link:hover { text-decoration: underline; }
+.stats-section { background-color: var(--navy); border-radius: 22px; margin: 20px auto !important; }
+.stats-section .section-title { color: var(--surface); }
+.stats-section .section-note { color: var(--footer-text); }
+.stats-grid { display: flex; flex-wrap: wrap; gap: 18px; }
+.stat-card { flex: 1 1 200px; background-color: #1d2b63; border-radius: 14px; padding: 22px; text-align: center; }
+.stat-label { color: var(--footer-text); }
+.stat-value { color: var(--surface); font-size: 34px; font-weight: 800; margin: 0; }
+.job-card, .internship-card { flex: 1 1 320px; background-color: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; }
+.job-card:hover, .internship-card:hover { border-color: var(--violet); }
+.job-title, .internship-position { font-size: 19px; margin-bottom: 2px; }
+.job-company, .internship-organization { color: var(--muted-secondary); margin: 0; }
+.job-meta, .internship-meta { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 12px 0; }
+.job-meta-item, .internship-meta-item { flex: 1 1 40%; }
+.job-card-actions, .internship-card-actions { display: flex; gap: 10px; margin-top: auto; padding-top: 10px; }
+.section-link { display: inline-block; margin-top: 18px; color: var(--violet); font-weight: 700; text-decoration: none; }
+.testimonial-card { flex: 1 1 300px; background-color: var(--surface); border-radius: 14px; padding: 24px; border-left: 5px solid var(--violet); box-shadow: 0 4px 14px rgba(19, 35, 91, 0.06); }
+.testimonial-quote { font-style: italic; color: #3a3f60; margin: 0 0 16px 0; }
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.testimonial-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+.testimonial-name { font-weight: 700; margin: 0; }
+.testimonial-role { font-size: 14px; color: var(--muted-secondary); margin: 0; }
+.cta-section { text-align: center; background-color: var(--violet-soft); border-radius: 22px; margin-bottom: 20px !important; }
+.cta-image { display: block; width: 100%; height: 260px; object-fit: cover; border-radius: 16px; margin-bottom: 26px; }
+.cta-title { font-size: 32px; }
+.cta-text { color: var(--muted); font-size: 17px; }
+.cta-actions { justify-content: center; }
+
