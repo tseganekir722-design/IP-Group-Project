@@ -1,0 +1,15 @@
+/* CareerPath AI — page-specific styles for skill-analysis.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== Skill gap analysis ===== */
+.target-career-form { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.target-career-form .form-group { flex: 1 1 260px; margin: 0; }
+.skill-row-have td:first-child { border-left: 4px solid #17804a; }
+.skill-row-partial td:first-child { border-left: 4px solid #e0a800; }
+.skill-row-missing td:first-child { border-left: 4px solid #c0392b; }
+.priority-item { display: flex; justify-content: space-between; gap: 10px; }
+.priority-level { font-weight: 800; font-size: 13px; padding: 2px 10px; border-radius: 20px; }
+.priority-high .priority-level { background-color: #fde5e5; color: #c0392b; }
+.priority-medium .priority-level { background-color: #fff3d6; color: #9a6a00; }
+.priority-low .priority-level { background-color: #dff5e8; color: #17804a; }
+
