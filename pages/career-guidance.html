@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered career assessment and recommendations.">
+  <title>Career Guidance | CareerPath AI</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/career-guidance.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-layout">
+    <aside class="app-sidebar" aria-label="Student navigation">
+      <a class="sidebar-logo" href="../index.html"><img class="sidebar-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="sidebar-logo-text">CareerPath AI</span></a>
+      <nav class="sidebar-nav" aria-label="Dashboard sections">
+      <ul class="sidebar-links">
+        <li class="sidebar-item"><a class="sidebar-link" href="dashboard.html">Dashboard</a></li>
+        <li class="sidebar-item"><a class="sidebar-link sidebar-link-active" href="career-guidance.html" aria-current="page">Career Guidance</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="jobs.html">Job Opportunities</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="internships.html">Internships</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="skill-analysis.html">Skill Gap Analysis</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="learning-roadmap.html">Learning Roadmap</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="applications.html">Applications</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="profile.html">Profile</a></li>
+      </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a class="sidebar-link" href="../index.html">Back to Home</a>
+        <a class="sidebar-link sidebar-link-logout" href="login.html">Log Out</a>
+      </div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar">
+        <h1 class="app-page-title">Career Guidance</h1>
+        <div class="topbar-user">
+          <img class="topbar-avatar" src="../assets/images/avatar-placeholder.png" alt="Profile photo of Hana Tesfaye (sample student)">
+          <span class="topbar-user-name">Hana Tesfaye</span>
+        </div>
+      </header>
+      <main class="app-main" id="main-content">
+        <figure class="page-banner"><img class="page-banner-image" src="../assets/images/career-mentoring.jpg" alt="A mentor giving career advice to a student"></figure>
+        <section class="guidance-intro" aria-labelledby="guidance-intro-title">
+          <h2 class="section-title" id="guidance-intro-title">Find the career path that fits you</h2>
+          <p>Complete the career assessment below. Our AI analyzes your academic background, skills, interests and goals to recommend career paths that match your strengths.</p>
+        </section>
+
+        <section class="assessment-section" aria-labelledby="assessment-title">
+          <h2 class="section-title" id="assessment-title">Career assessment</h2>
+          <form class="assessment-form" action="#results" method="get">
+            <fieldset class="form-section">
+              <legend class="form-section-title">Academic background</legend>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label" for="cg-department">Department</label><input class="form-input" type="text" id="cg-department" name="department" value="Software Engineering"></div>
+                <div class="form-group"><label class="form-label" for="cg-year">Academic year</label><select class="form-select" id="cg-year" name="year"><option value="">Select year</option><option value="1st-year">1st Year</option><option value="2nd-year">2nd Year</option><option value="3rd-year">3rd Year</option><option value="4th-year">4th Year</option><option value="5th-year">5th Year</option><option value="graduate">Graduate</option></select></div>
+                <div class="form-group"><label class="form-label" for="cg-gpa">CGPA (optional)</label><input class="form-input" type="number" id="cg-gpa" name="gpa" min="0" max="4" step="0.01" placeholder="3.45"></div>
+              </div>
+              <div class="form-group"><label class="form-label" for="cg-courses">Favorite courses</label><input class="form-input" type="text" id="cg-courses" name="courses" placeholder="e.g. Web Programming, Database Systems, HCI"></div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend class="form-section-title">Technical skills</legend>
+              <div class="checkbox-grid"><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-0" name="tech" value="HTML/CSS"><label class="form-check-label" for="tech-0">HTML/CSS</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-1" name="tech" value="JavaScript"><label class="form-check-label" for="tech-1">JavaScript</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-2" name="tech" value="Python"><label class="form-check-label" for="tech-2">Python</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-3" name="tech" value="Java"><label class="form-check-label" for="tech-3">Java</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-4" name="tech" value="SQL"><label class="form-check-label" for="tech-4">SQL</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-5" name="tech" value="Git"><label class="form-check-label" for="tech-5">Git</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-6" name="tech" value="Figma"><label class="form-check-label" for="tech-6">Figma</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-7" name="tech" value="Machine Learning"><label class="form-check-label" for="tech-7">Machine Learning</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-8" name="tech" value="Cloud Computing"><label class="form-check-label" for="tech-8">Cloud Computing</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="tech-9" name="tech" value="Networking"><label class="form-check-label" for="tech-9">Networking</label></div></div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend class="form-section-title">Soft skills</legend>
+              <div class="checkbox-grid"><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-0" name="soft" value="Communication"><label class="form-check-label" for="soft-0">Communication</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-1" name="soft" value="Teamwork"><label class="form-check-label" for="soft-1">Teamwork</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-2" name="soft" value="Problem Solving"><label class="form-check-label" for="soft-2">Problem Solving</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-3" name="soft" value="Leadership"><label class="form-check-label" for="soft-3">Leadership</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-4" name="soft" value="Time Management"><label class="form-check-label" for="soft-4">Time Management</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-5" name="soft" value="Creativity"><label class="form-check-label" for="soft-5">Creativity</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-6" name="soft" value="Critical Thinking"><label class="form-check-label" for="soft-6">Critical Thinking</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="soft-7" name="soft" value="Adaptability"><label class="form-check-label" for="soft-7">Adaptability</label></div></div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend class="form-section-title">Personal interests</legend>
+              <div class="checkbox-grid"><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-0" name="interest" value="Building websites and apps"><label class="form-check-label" for="interest-0">Building websites and apps</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-1" name="interest" value="Designing user experiences"><label class="form-check-label" for="interest-1">Designing user experiences</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-2" name="interest" value="Working with data"><label class="form-check-label" for="interest-2">Working with data</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-3" name="interest" value="Artificial intelligence"><label class="form-check-label" for="interest-3">Artificial intelligence</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-4" name="interest" value="Solving logic puzzles"><label class="form-check-label" for="interest-4">Solving logic puzzles</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-5" name="interest" value="Helping and teaching others"><label class="form-check-label" for="interest-5">Helping and teaching others</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-6" name="interest" value="Managing projects"><label class="form-check-label" for="interest-6">Managing projects</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-7" name="interest" value="Security and ethical hacking"><label class="form-check-label" for="interest-7">Security and ethical hacking</label></div></div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend class="form-section-title">Career goals</legend>
+              <div class="form-group"><label class="form-label" for="cg-goal">Describe your career goals</label><textarea class="form-textarea" id="cg-goal" name="goal" rows="4" placeholder="e.g. I want to become a frontend developer at a product company within two years of graduating."></textarea></div>
+              <div class="form-group"><label class="form-label" for="cg-timeline">When do you want to start working?</label><select class="form-select" id="cg-timeline" name="timeline"><option value="">Select timeline</option><option value="within-6-months">Within 6 months</option><option value="6-to-12-months">6 to 12 months</option><option value="after-graduation">After graduation</option><option value="not-sure-yet">Not sure yet</option></select></div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend class="form-section-title">Preferred work environment</legend>
+              <div class="radio-group"><div class="form-radio-item"><input class="form-radio" type="radio" id="env-0" name="environment" value="On-site"><label class="form-check-label" for="env-0">On-site</label></div><div class="form-radio-item"><input class="form-radio" type="radio" id="env-1" name="environment" value="Remote"><label class="form-check-label" for="env-1">Remote</label></div><div class="form-radio-item"><input class="form-radio" type="radio" id="env-2" name="environment" value="Hybrid"><label class="form-check-label" for="env-2">Hybrid</label></div><div class="form-radio-item"><input class="form-radio" type="radio" id="env-3" name="environment" value="No preference"><label class="form-check-label" for="env-3">No preference</label></div></div>
+              <div class="form-group"><label class="form-label" for="cg-org">Preferred organization type</label><select class="form-select" id="cg-org" name="orgType"><option value="">Select type</option><option value="startup">Startup</option><option value="large-company">Large company</option><option value="government">Government</option><option value="ngo">NGO</option><option value="research-institution">Research institution</option></select></div>
+            </fieldset>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Get Career Recommendations</button>
+              <button class="button button-secondary" type="reset">Reset Form</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="results-section" id="results" aria-labelledby="results-title">
+          <h2 class="section-title" id="results-title">Career recommendation results</h2>
+          <p class="section-note">Sample results with illustrative match percentages.</p>
+          <div class="career-results-grid">
+            <article class="career-result-card">
+              <header class="career-result-header"><h3 class="career-title">Frontend Developer</h3><p class="match-badge">91% match</p></header>
+              <section class="career-description"><h4 class="career-subheading">Career description</h4><p>Frontend developers build the visual and interactive parts of websites and web applications, turning designs into accessible, responsive interfaces.</p></section>
+              <section class="career-required-skills"><h4 class="career-subheading">Required skills</h4><ul class="skill-tags"><li class="skill-tag">HTML</li><li class="skill-tag">CSS</li><li class="skill-tag">JavaScript</li><li class="skill-tag">React</li><li class="skill-tag">Git</li><li class="skill-tag">Responsive Design</li></ul></section>
+              <section class="career-opportunities"><h4 class="career-subheading">Career opportunities</h4><ul class="opportunity-list"><li class="opportunity-item">Junior Frontend Developer</li><li class="opportunity-item">Web Developer</li><li class="opportunity-item">Frontend Developer Intern</li></ul></section>
+              <footer class="career-result-actions"><a class="button button-secondary" href="skill-analysis.html">Analyze Skill Gap</a> <a class="button button-primary" href="learning-roadmap.html">View Learning Roadmap</a></footer>
+            </article>
+            <article class="career-result-card">
+              <header class="career-result-header"><h3 class="career-title">UI/UX Designer</h3><p class="match-badge">84% match</p></header>
+              <section class="career-description"><h4 class="career-subheading">Career description</h4><p>UI/UX designers research user needs and design intuitive digital experiences, from wireframes to polished interface prototypes.</p></section>
+              <section class="career-required-skills"><h4 class="career-subheading">Required skills</h4><ul class="skill-tags"><li class="skill-tag">Figma</li><li class="skill-tag">User Research</li><li class="skill-tag">Wireframing</li><li class="skill-tag">Prototyping</li><li class="skill-tag">Visual Design</li></ul></section>
+              <section class="career-opportunities"><h4 class="career-subheading">Career opportunities</h4><ul class="opportunity-list"><li class="opportunity-item">UI/UX Design Intern</li><li class="opportunity-item">Product Designer</li><li class="opportunity-item">Interaction Designer</li></ul></section>
+              <footer class="career-result-actions"><a class="button button-secondary" href="skill-analysis.html">Analyze Skill Gap</a> <a class="button button-primary" href="learning-roadmap.html">View Learning Roadmap</a></footer>
+            </article>
+            <article class="career-result-card">
+              <header class="career-result-header"><h3 class="career-title">Data Analyst</h3><p class="match-badge">76% match</p></header>
+              <section class="career-description"><h4 class="career-subheading">Career description</h4><p>Data analysts collect, clean and interpret data to help organizations make evidence-based decisions.</p></section>
+              <section class="career-required-skills"><h4 class="career-subheading">Required skills</h4><ul class="skill-tags"><li class="skill-tag">SQL</li><li class="skill-tag">Excel</li><li class="skill-tag">Python</li><li class="skill-tag">Power BI</li><li class="skill-tag">Statistics</li></ul></section>
+              <section class="career-opportunities"><h4 class="career-subheading">Career opportunities</h4><ul class="opportunity-list"><li class="opportunity-item">Data Analyst Intern</li><li class="opportunity-item">Business Intelligence Analyst</li><li class="opportunity-item">Reporting Analyst</li></ul></section>
+              <footer class="career-result-actions"><a class="button button-secondary" href="skill-analysis.html">Analyze Skill Gap</a> <a class="button button-primary" href="learning-roadmap.html">View Learning Roadmap</a></footer>
+            </article>
+          </div>
+        </section>
+      </main>
+
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-logo">CareerPath AI</h2>
+        <p class="footer-tagline">AI-Powered Career Guidance, Job and Internship Matching System for University Students.</p>
+      </section>
+      <nav class="footer-nav" aria-label="Platform links">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/career-guidance.html">Career Guidance</a></li>
+          <li><a href="../pages/jobs.html">Job Opportunities</a></li>
+          <li><a href="../pages/internships.html">Internships</a></li>
+          <li><a href="../pages/skill-analysis.html">Skill Gap Analysis</a></li>
+          <li><a href="../pages/learning-roadmap.html">Learning Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Account links">
+        <h3 class="footer-heading">Account</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/login.html">Login</a></li>
+          <li><a href="../pages/register.html">Register</a></li>
+          <li><a href="../pages/dashboard.html">Dashboard</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
