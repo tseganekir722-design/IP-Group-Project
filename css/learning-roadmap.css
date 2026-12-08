@@ -1,0 +1,13 @@
+/* CareerPath AI — page-specific styles for learning-roadmap.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== Learning roadmap ===== */
+.roadmap-steps, .milestone-list { display: flex; flex-direction: column; gap: 14px; }
+.roadmap-step { background-color: #fafaff; border: 1px solid var(--border); border-left: 6px solid #cfd1e0; border-radius: 12px; padding: 18px; }
+.roadmap-step-completed { border-left-color: #17804a; }
+.roadmap-step-in-progress { border-left-color: var(--violet); background-color: #f4f0ff; }
+.roadmap-step-title { font-size: 18px; }
+.milestone-done { color: #17804a; }
+.milestone-current { color: var(--violet); font-weight: 700; }
+.course-card .button { margin-top: auto; }
+
