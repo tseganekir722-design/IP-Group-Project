@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your CareerPath AI student account.">
+  <title>Login | CareerPath AI</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/login.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main class="auth-main" id="main-content">
+    <section class="auth-card" aria-labelledby="login-title">
+      <a class="auth-logo" href="../index.html"><img class="auth-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="auth-logo-text">CareerPath AI</span></a>
+      <h1 class="auth-title" id="login-title">Welcome back</h1>
+      <p class="auth-subtitle">Log in to continue your career journey and see your latest recommendations.</p>
+      <p class="demo-note" id="demo-form-note">Static demonstration only. No account is created, no data is saved, and no reset email is sent. Use example details, not your real password.</p>
+      <form class="auth-form login-form" action="dashboard.html" method="get">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email address</label>
+          <input class="form-input" type="email" id="login-email" placeholder="you@university.edu" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <input class="form-input" type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password" required>
+        </div>
+        <div class="form-row form-row-between">
+          <div class="form-check">
+            <input class="form-checkbox" type="checkbox" id="remember-me">
+            <label class="form-check-label" for="remember-me">Remember me</label>
+          </div>
+          <a class="form-link forgot-password-link" href="#forgot-password">Forgot password?</a>
+        </div>
+        <button class="button button-primary button-block" type="submit">Log In</button>
+      </form>
+      <p class="auth-divider"><span>or</span></p>
+      <button class="button button-google button-block" type="button"><img class="button-icon" src="../assets/icons/google.svg" alt=""> Continue with Google</button>
+      <p class="form-hint">Google sign-in is a visual example only.</p>
+      <p class="auth-switch">Don't have an account? <a class="form-link" href="register.html">Create one</a></p>
+      <p class="auth-back"><a class="form-link" href="../index.html">Back to Home</a></p>
+    </section>
+    <section class="auth-card auth-legal" id="forgot-password" aria-labelledby="forgot-title">
+      <h2 class="card-title" id="forgot-title">Forgot your password?</h2>
+      <form class="auth-form" action="login.html" method="get">
+        <div class="form-group">
+          <label class="form-label" for="reset-email">Email address</label>
+          <input class="form-input" type="email" id="reset-email" placeholder="you@university.edu" autocomplete="email" required>
+        </div>
+        <button class="button button-primary button-block" type="submit">Send Reset Link</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-logo">CareerPath AI</h2>
+        <p class="footer-tagline">AI-Powered Career Guidance, Job and Internship Matching System for University Students.</p>
+      </section>
+      <nav class="footer-nav" aria-label="Platform links">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/career-guidance.html">Career Guidance</a></li>
+          <li><a href="../pages/jobs.html">Job Opportunities</a></li>
+          <li><a href="../pages/internships.html">Internships</a></li>
+          <li><a href="../pages/skill-analysis.html">Skill Gap Analysis</a></li>
+          <li><a href="../pages/learning-roadmap.html">Learning Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Account links">
+        <h3 class="footer-heading">Account</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/login.html">Login</a></li>
+          <li><a href="../pages/register.html">Register</a></li>
+          <li><a href="../pages/dashboard.html">Dashboard</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
