@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare your skills with your target career requirements.">
+  <title>Skill Gap Analysis | CareerPath AI</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/skill-analysis.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-layout">
+    <aside class="app-sidebar" aria-label="Student navigation">
+      <a class="sidebar-logo" href="../index.html"><img class="sidebar-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="sidebar-logo-text">CareerPath AI</span></a>
+      <nav class="sidebar-nav" aria-label="Dashboard sections">
+      <ul class="sidebar-links">
+        <li class="sidebar-item"><a class="sidebar-link" href="dashboard.html">Dashboard</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="career-guidance.html">Career Guidance</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="jobs.html">Job Opportunities</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="internships.html">Internships</a></li>
+        <li class="sidebar-item"><a class="sidebar-link sidebar-link-active" href="skill-analysis.html" aria-current="page">Skill Gap Analysis</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="learning-roadmap.html">Learning Roadmap</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="applications.html">Applications</a></li>
+        <li class="sidebar-item"><a class="sidebar-link" href="profile.html">Profile</a></li>
+      </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a class="sidebar-link" href="../index.html">Back to Home</a>
+        <a class="sidebar-link sidebar-link-logout" href="login.html">Log Out</a>
+      </div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar">
+        <h1 class="app-page-title">Skill Gap Analysis</h1>
+        <div class="topbar-user">
+          <img class="topbar-avatar" src="../assets/images/avatar-placeholder.png" alt="Profile photo of Hana Tesfaye (sample student)">
+          <span class="topbar-user-name">Hana Tesfaye</span>
+        </div>
+      </header>
+      <main class="app-main" id="main-content">
+        <section class="target-career" aria-labelledby="target-title">
+          <h2 class="section-title" id="target-title">Target career selection</h2>
+          <form class="target-career-form" action="skill-analysis.html" method="get">
+            <label class="form-label" for="target-career">Select your target career</label>
+            <select class="form-select" id="target-career" name="career">
+              <option value="frontend-developer" selected>Frontend Developer</option>
+              <option value="ui-ux-designer">UI/UX Designer</option>
+              <option value="data-analyst">Data Analyst</option>
+              <option value="backend-developer">Backend Developer</option>
+              <option value="ml-engineer">AI/ML Engineer</option>
+            </select>
+            <button class="button button-primary" type="submit">Analyze Skills</button>
+          </form>
+        </section>
+
+        <section class="current-skills" aria-labelledby="current-skills-title">
+          <h2 class="section-title" id="current-skills-title">Current student skills</h2>
+          <ul class="skill-tags"><li class="skill-tag">HTML</li><li class="skill-tag">CSS</li><li class="skill-tag">JavaScript</li><li class="skill-tag">Git &amp; GitHub</li><li class="skill-tag">Responsive Design</li><li class="skill-tag">React (basic)</li><li class="skill-tag">Java</li><li class="skill-tag">SQL</li><li class="skill-tag">Communication</li><li class="skill-tag">Teamwork</li></ul>
+          <a class="section-link" href="profile.html">Update your skills</a>
+        </section>
+
+        <section class="required-skills" aria-labelledby="required-title">
+          <h2 class="section-title" id="required-title">Required skills for Frontend Developer: existing vs missing</h2>
+          <table tabindex="0" class="data-table skill-table">
+            <caption class="table-caption">Required proficiency compared with your current proficiency (sample analysis)</caption>
+            <thead><tr><th scope="col">Skill</th><th scope="col">Required level</th><th scope="col">Your level</th><th scope="col">Status</th></tr></thead>
+            <tbody><tr class="skill-row skill-row-have"><th scope="row">HTML</th><td>Advanced</td><td>Advanced</td><td><span class="status-badge status-have">Have</span></td></tr><tr class="skill-row skill-row-have"><th scope="row">CSS</th><td>Advanced</td><td>Intermediate</td><td><span class="status-badge status-have">Have</span></td></tr><tr class="skill-row skill-row-have"><th scope="row">JavaScript</th><td>Advanced</td><td>Intermediate</td><td><span class="status-badge status-have">Have</span></td></tr><tr class="skill-row skill-row-have"><th scope="row">Git &amp; GitHub</th><td>Intermediate</td><td>Intermediate</td><td><span class="status-badge status-have">Have</span></td></tr><tr class="skill-row skill-row-have"><th scope="row">Responsive Design</th><td>Intermediate</td><td>Intermediate</td><td><span class="status-badge status-have">Have</span></td></tr><tr class="skill-row skill-row-partial"><th scope="row">Accessibility (WCAG)</th><td>Intermediate</td><td>Beginner</td><td><span class="status-badge status-partial">Partial</span></td></tr><tr class="skill-row skill-row-partial"><th scope="row">React</th><td>Intermediate</td><td>Beginner</td><td><span class="status-badge status-partial">Partial</span></td></tr><tr class="skill-row skill-row-missing"><th scope="row">TypeScript</th><td>Intermediate</td><td>None</td><td><span class="status-badge status-missing">Missing</span></td></tr><tr class="skill-row skill-row-missing"><th scope="row">Frontend Testing</th><td>Beginner</td><td>None</td><td><span class="status-badge status-missing">Missing</span></td></tr><tr class="skill-row skill-row-missing"><th scope="row">REST APIs</th><td>Intermediate</td><td>None</td><td><span class="status-badge status-missing">Missing</span></td></tr><tr class="skill-row skill-row-missing"><th scope="row">Web Performance</th><td>Beginner</td><td>None</td><td><span class="status-badge status-missing">Missing</span></td></tr></tbody>
+          </table>
+        </section>
+
+        <section class="proficiency-section" aria-labelledby="proficiency-title">
+          <h2 class="section-title" id="proficiency-title">Skill proficiency levels</h2>
+          <ul class="proficiency-list">
+            <li class="proficiency-item"><label class="proficiency-label" for="prof-0">HTML</label><meter class="proficiency-meter" id="prof-0" min="0" max="100" value="90">90%</meter><span class="proficiency-value">90%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-1">CSS</label><meter class="proficiency-meter" id="prof-1" min="0" max="100" value="75">75%</meter><span class="proficiency-value">75%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-2">JavaScript</label><meter class="proficiency-meter" id="prof-2" min="0" max="100" value="70">70%</meter><span class="proficiency-value">70%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-3">Git &amp; GitHub</label><meter class="proficiency-meter" id="prof-3" min="0" max="100" value="65">65%</meter><span class="proficiency-value">65%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-4">React</label><meter class="proficiency-meter" id="prof-4" min="0" max="100" value="35">35%</meter><span class="proficiency-value">35%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-5">Accessibility</label><meter class="proficiency-meter" id="prof-5" min="0" max="100" value="30">30%</meter><span class="proficiency-value">30%</span></li><li class="proficiency-item"><label class="proficiency-label" for="prof-6">TypeScript</label><meter class="proficiency-meter" id="prof-6" min="0" max="100" value="0">0%</meter><span class="proficiency-value">0%</span></li>
+          </ul>
+        </section>
+
+        <section class="gap-summary" aria-labelledby="gap-summary-title">
+          <h2 class="section-title" id="gap-summary-title">Skill gap summary</h2>
+          <dl class="stats-grid">
+            <div class="stat-card"><dt class="stat-label">Skills required</dt><dd class="stat-value">11</dd></div>
+            <div class="stat-card stat-success"><dt class="stat-label">Skills you have</dt><dd class="stat-value">5</dd></div>
+            <div class="stat-card stat-warning"><dt class="stat-label">Partially developed</dt><dd class="stat-value">2</dd></div>
+            <div class="stat-card stat-danger"><dt class="stat-label">Missing skills</dt><dd class="stat-value">4</dd></div>
+          </dl>
+        </section>
+
+        <section class="recommended-skills" aria-labelledby="rec-skills-title">
+          <h2 class="section-title" id="rec-skills-title">Recommended skills to develop and learning priority</h2>
+          <ol class="priority-list">
+            <li class="priority-item priority-high"><h3 class="priority-skill">React</h3><p class="priority-level">Priority: <strong>High</strong></p><p>Required by 82% of matched frontend roles (sample value).</p></li>
+            <li class="priority-item priority-high"><h3 class="priority-skill">TypeScript</h3><p class="priority-level">Priority: <strong>High</strong></p><p>Increasingly expected for junior frontend positions.</p></li>
+            <li class="priority-item priority-medium"><h3 class="priority-skill">REST APIs</h3><p class="priority-level">Priority: <strong>Medium</strong></p><p>Needed to connect interfaces with backend services.</p></li>
+            <li class="priority-item priority-medium"><h3 class="priority-skill">Accessibility (WCAG)</h3><p class="priority-level">Priority: <strong>Medium</strong></p><p>Improves the quality and reach of your interfaces.</p></li>
+            <li class="priority-item priority-low"><h3 class="priority-skill">Frontend Testing</h3><p class="priority-level">Priority: <strong>Low</strong></p><p>Valuable for team environments and code quality.</p></li>
+            <li class="priority-item priority-low"><h3 class="priority-skill">Web Performance</h3><p class="priority-level">Priority: <strong>Low</strong></p><p>Helpful for building fast, optimized web applications.</p></li>
+          </ol>
+        </section>
+
+        <section class="readiness-progress" aria-labelledby="readiness-progress-title">
+          <h2 class="section-title" id="readiness-progress-title">Career readiness progress</h2>
+          <label class="progress-label" for="readiness-bar">Frontend Developer readiness: 68% (sample value)</label>
+          <progress class="progress-bar" id="readiness-bar" value="68" max="100">68%</progress>
+        </section>
+
+        <section class="development-recommendations" aria-labelledby="dev-rec-title">
+          <h2 class="section-title" id="dev-rec-title">Skill development recommendations</h2>
+          <ul class="recommendation-list">
+            <li class="recommendation-item">Complete a React fundamentals course and build two small projects.</li>
+            <li class="recommendation-item">Convert one existing JavaScript project to TypeScript.</li>
+            <li class="recommendation-item">Integrate a public REST API into a portfolio application.</li>
+            <li class="recommendation-item">Audit your portfolio site using accessibility guidelines.</li>
+          </ul>
+          <a class="button button-primary" href="learning-roadmap.html">Generate Learning Roadmap</a>
+        </section>
+      </main>
+
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-logo">CareerPath AI</h2>
+        <p class="footer-tagline">AI-Powered Career Guidance, Job and Internship Matching System for University Students.</p>
+      </section>
+      <nav class="footer-nav" aria-label="Platform links">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/career-guidance.html">Career Guidance</a></li>
+          <li><a href="../pages/jobs.html">Job Opportunities</a></li>
+          <li><a href="../pages/internships.html">Internships</a></li>
+          <li><a href="../pages/skill-analysis.html">Skill Gap Analysis</a></li>
+          <li><a href="../pages/learning-roadmap.html">Learning Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Account links">
+        <h3 class="footer-heading">Account</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/login.html">Login</a></li>
+          <li><a href="../pages/register.html">Register</a></li>
+          <li><a href="../pages/dashboard.html">Dashboard</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
