@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a free CareerPath AI student account.">
+  <title>Register | CareerPath AI</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/register.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main class="auth-main" id="main-content">
+    <section class="auth-card auth-card-wide" aria-labelledby="register-title">
+      <a class="auth-logo" href="../index.html"><img class="auth-logo-image" src="../assets/images/logo.png" alt="CareerPath AI logo"> <span class="auth-logo-text">CareerPath AI</span></a>
+      <h1 class="auth-title" id="register-title">Create your student account</h1>
+      <p class="auth-subtitle">Tell us about yourself so we can personalize your career recommendations.</p>
+      <p class="demo-note" id="demo-form-note">Static demonstration only. No account is created, no data is saved, and no reset email is sent. Use example details, not your real password.</p>
+      <form class="auth-form register-form" action="dashboard.html" method="get">
+        <fieldset class="form-section">
+          <legend class="form-section-title">Account details</legend>
+          <div class="form-group"><label class="form-label" for="full-name">Full name</label><input class="form-input" type="text" id="full-name" placeholder="e.g. Hana Tesfaye" autocomplete="name" required></div>
+          <div class="form-group"><label class="form-label" for="reg-email">Email address</label><input class="form-input" type="email" id="reg-email" placeholder="you@university.edu" autocomplete="email" required></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="reg-password">Password</label><input class="form-input" type="password" id="reg-password" minlength="8" autocomplete="new-password" aria-describedby="password-hint" required><small class="form-hint" id="password-hint">At least 8 characters.</small></div>
+            <div class="form-group"><label class="form-label" for="confirm-password">Confirm password</label><input class="form-input" type="password" id="confirm-password" minlength="8" autocomplete="new-password" required></div>
+          </div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend class="form-section-title">Academic information</legend>
+          <div class="form-group"><label class="form-label" for="university">University name</label><input class="form-input" type="text" id="university" placeholder="e.g. Addis Ababa University" required></div>
+          <div class="form-group"><label class="form-label" for="department">Department or field of study</label><select class="form-select" id="department" required><option value="">Select your department</option><option value="software-engineering">Software Engineering</option><option value="computer-science">Computer Science</option><option value="information-systems">Information Systems</option><option value="information-technology">Information Technology</option><option value="electrical-engineering">Electrical Engineering</option><option value="statistics">Statistics</option><option value="business-administration">Business Administration</option><option value="other">Other</option></select></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="academic-year">Academic year</label><select class="form-select" id="academic-year" required><option value="">Select year</option><option value="1st-year">1st Year</option><option value="2nd-year">2nd Year</option><option value="3rd-year">3rd Year</option><option value="4th-year">4th Year</option><option value="5th-year">5th Year</option><option value="graduate">Graduate</option></select></div>
+            <div class="form-group"><label class="form-label" for="graduation-year">Expected graduation year</label><input class="form-input" type="number" id="graduation-year" min="2026" max="2032" placeholder="2027" required></div>
+          </div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend class="form-section-title">Skills and interests</legend>
+          <div class="form-group"><label class="form-label" for="technical-skills">Technical skills</label><textarea class="form-textarea" id="technical-skills" rows="3" placeholder="e.g. HTML, Java, Python, SQL, Git" aria-describedby="skills-hint"></textarea><small class="form-hint" id="skills-hint">Separate skills with commas.</small></div>
+          <fieldset class="form-group checkbox-group">
+            <legend class="form-label">Career interests</legend>
+            <div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-web" value="web"><label class="form-check-label" for="interest-web">Web Development</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-mobile" value="mobile"><label class="form-check-label" for="interest-mobile">Mobile Development</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-data" value="data"><label class="form-check-label" for="interest-data">Data Science &amp; Analytics</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-ai" value="ai"><label class="form-check-label" for="interest-ai">Artificial Intelligence / ML</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-uiux" value="uiux"><label class="form-check-label" for="interest-uiux">UI/UX Design</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-cloud" value="cloud"><label class="form-check-label" for="interest-cloud">Cloud &amp; DevOps</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-security" value="security"><label class="form-check-label" for="interest-security">Cybersecurity</label></div><div class="form-check"><input class="form-checkbox" type="checkbox" id="interest-pm" value="pm"><label class="form-check-label" for="interest-pm">Project Management</label></div>
+          </fieldset>
+        </fieldset>
+        <div class="form-check form-terms">
+          <input class="form-checkbox" type="checkbox" id="terms" required>
+          <label class="form-check-label" for="terms">I agree to the <a class="form-link" href="#terms-and-conditions">Terms and Conditions</a> and <a class="form-link" href="#privacy-policy">Privacy Policy</a>.</label>
+        </div>
+        <button class="button button-primary button-block" type="submit">Create Account</button>
+      </form>
+      <p class="auth-switch">Already have an account? <a class="form-link" href="login.html">Log in</a></p>
+      <p class="auth-back"><a class="form-link" href="../index.html">Back to Home</a></p>
+    </section>
+    <section class="auth-card auth-legal" aria-labelledby="terms-and-conditions">
+      <h2 class="card-title" id="terms-and-conditions">Terms and Conditions</h2>
+      <p>By creating an account you agree to use CareerPath AI honestly, keep your login private and provide accurate profile information.</p>
+      <h2 class="card-title" id="privacy-policy">Privacy Policy</h2>
+      <p>We use your profile only to give you career recommendations. We never sell your personal data to anyone.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-logo">CareerPath AI</h2>
+        <p class="footer-tagline">AI-Powered Career Guidance, Job and Internship Matching System for University Students.</p>
+      </section>
+      <nav class="footer-nav" aria-label="Platform links">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/career-guidance.html">Career Guidance</a></li>
+          <li><a href="../pages/jobs.html">Job Opportunities</a></li>
+          <li><a href="../pages/internships.html">Internships</a></li>
+          <li><a href="../pages/skill-analysis.html">Skill Gap Analysis</a></li>
+          <li><a href="../pages/learning-roadmap.html">Learning Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Account links">
+        <h3 class="footer-heading">Account</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/login.html">Login</a></li>
+          <li><a href="../pages/register.html">Register</a></li>
+          <li><a href="../pages/dashboard.html">Dashboard</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-nav" aria-label="Company links">
+        <h3 class="footer-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="mailto:team@example.edu">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-disclaimer">All companies, students, statistics and opportunities shown are illustrative sample data for a university Software Engineering project and are not real vacancies.</p>
+    <p class="footer-copyright"><small>&copy; 2026 CareerPath AI. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
