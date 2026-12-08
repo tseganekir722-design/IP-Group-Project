@@ -1,0 +1,5 @@
+/* CareerPath AI — page-specific styles for login.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+.auth-legal { max-width: 760px; }
+.auth-form > .button-primary { margin-top: 12px; }
