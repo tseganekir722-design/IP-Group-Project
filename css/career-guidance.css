@@ -1,0 +1,8 @@
+/* CareerPath AI — page-specific styles for career-guidance.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== Career guidance ===== */
+.assessment-form .form-section { background-color: #fafaff; }
+.career-result-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.career-description, .career-text { color: var(--muted); }
+
