@@ -1,0 +1,252 @@
+/* ===== Grid, responsive design, transitions and animation ===== */
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { min-width: 0; background-image: linear-gradient(180deg, #fbfbfe 0%, var(--page) 42%); }
+img { display: block; }
+a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+a, .button, .nav-link, .sidebar-link, .quick-action-link, .pagination-link {
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease,
+              box-shadow 180ms ease, transform 180ms ease;
+}
+.button:hover, .quick-action-link:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(19, 35, 91, 0.14); }
+.button:active, .quick-action-link:active { transform: translateY(0); }
+.button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid #a88ff4; outline-offset: 3px;
+}
+::selection { background-color: var(--violet); color: var(--surface); }
+
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background-color: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 3px 18px rgba(19, 35, 91, 0.05);
+  backdrop-filter: blur(12px);
+}
+.nav-link { position: relative; }
+.nav-link:not(.nav-link-cta)::after {
+  content: ""; position: absolute; left: 14px; right: 14px; bottom: 4px; height: 2px;
+  background-color: var(--violet); transform: scaleX(0); transform-origin: left;
+  transition: transform 180ms ease;
+}
+.nav-link:not(.nav-link-cta):hover::after { transform: scaleX(1); }
+
+/* CSS Grid card layouts */
+.features-grid, .testimonials-grid, .job-grid, .internship-grid, .career-grid,
+.career-results-grid, .course-grid, .overview-grid, 
+.dashboard-grid, .stats-grid, .mission-vision-grid, .solutions-grid, .team-grid, .gallery-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+.overview-grid,  .stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+}
+.team-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.mission-vision-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.checkbox-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px 22px; }
+.checkbox-grid > *, .checkbox-group > *, .radio-group > * { flex: initial; }
+
+.feature-card, .testimonial-card, .job-card, .internship-card, .career-card,
+.career-result-card, .course-card, .overview-card, .stat-card, .dashboard-card,
+.project-card, .mv-card, .solution-card, .gallery-item, .team-card {
+  min-width: 0; width: auto; flex: initial;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+.feature-card, .job-card, .internship-card, .career-card, .career-result-card,
+.course-card, .dashboard-card, .solution-card, .team-card { box-shadow: 0 4px 16px rgba(19, 35, 91, 0.045); }
+.feature-card:hover, .testimonial-card:hover, .job-card:hover, .internship-card:hover,
+.career-card:hover, .career-result-card:hover, .course-card:hover, .solution-card:hover,
+.team-card:hover, .gallery-item:hover {
+  transform: translateY(-6px); border-color: #b8a7ed; box-shadow: var(--shadow-hover);
+}
+.job-card, .internship-card { position: relative; overflow: hidden; border-top: 4px solid var(--violet); }
+.job-card:target, .internship-card:target { outline: 4px solid #cbbcf5; outline-offset: 4px; animation: highlightCard 900ms ease both; }
+.job-card-header, .internship-card-header { min-height: 126px; }
+.job-description, .internship-eligibility { color: var(--muted); }
+.gallery-item { overflow: hidden; }
+.gallery-item img, .page-banner-image, .about-image, .intro-image { transition: transform 400ms ease; }
+.gallery-item:hover img { transform: scale(1.035); }
+.skill-tag { transition: background-color 180ms ease, color 180ms ease, transform 180ms ease; }
+.skill-tag:hover { background-color: var(--violet); color: var(--surface); transform: translateY(-1px); }
+.match-badge { align-self: flex-start; width: max-content; box-shadow: 0 4px 12px rgba(108, 76, 224, 0.2); }
+
+/* Two-column Grid layouts for large content areas */
+.hero, .intro-section, .page-hero, .about-split {
+  display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center; gap: 52px;
+}
+.about-split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.about-split-reverse .about-image { order: 2; }
+.hero-content, .hero-media, .page-hero-content, .page-hero-media, .intro-text, .about-text, .intro-image, .about-image {
+  width: auto; min-width: 0; flex: initial;
+}
+.hero { padding-top: 78px; padding-bottom: 78px; }
+.hero-title { font-size: clamp(38px, 4.2vw, 58px); letter-spacing: -0.035em; }
+.hero-description { max-width: 660px; }
+.hero-media { position: relative; }
+.hero-image { width: 100%; border: 8px solid rgba(255, 255, 255, 0.75); animation: gentleFloat 6s ease-in-out 1; }
+.hero-eyebrow { box-shadow: inset 0 0 0 1px rgba(108, 76, 224, 0.1); }
+.intro-image, .about-image { width: 100%; }
+.step-item { transition: transform 220ms ease, box-shadow 220ms ease; }
+.step-item:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.cta-section { box-shadow: inset 0 0 0 1px rgba(108, 76, 224, 0.08); }
+
+
+/* Student area: Grid sidebar and content */
+.app-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: 100vh; }
+.app-sidebar { width: auto; min-width: 0; }
+.sidebar-link { border-left: 3px solid transparent; }
+.sidebar-link:hover { transform: translateX(3px); }
+.sidebar-link-active { border-left-color: var(--surface); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+.app-content { width: auto; }
+.app-topbar { position: sticky; top: 0; z-index: 15; box-shadow: 0 3px 16px rgba(19, 35, 91, 0.04); }
+.app-main > section { box-shadow: 0 5px 20px rgba(19, 35, 91, 0.04); }
+.page-banner { overflow: hidden; }
+.page-banner:hover .page-banner-image { transform: scale(1.015); }
+.data-table { display: block; overflow-x: auto; white-space: normal; }
+.data-table th, .data-table td { min-width: 110px; }
+progress, meter { transition: filter 180ms ease; }
+progress:hover, meter:hover { filter: brightness(1.08); }
+.auth-card { border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 24px 65px rgba(19, 35, 91, 0.14); animation: fadeUp 550ms ease both; }
+.auth-main { background-image: radial-gradient(circle at top left, #e5defe 0, transparent 42%), linear-gradient(135deg, #f6f7ff, #eeeff9); }
+
+/* Gentle entrance animations */
+main > section, .app-main > section, .app-main > figure { animation: fadeUp 550ms ease both; }
+main > section:nth-child(2), .app-main > section:nth-child(2) { animation-delay: 70ms; }
+main > section:nth-child(3), .app-main > section:nth-child(3) { animation-delay: 120ms; }
+.hero-content > *, .page-hero-content > * { animation: fadeUp 550ms ease both; }
+.hero-content > *:nth-child(2), .page-hero-content > *:nth-child(2) { animation-delay: 80ms; }
+.hero-content > *:nth-child(3), .page-hero-content > *:nth-child(3) { animation-delay: 150ms; }
+.hero-content > *:nth-child(4), .page-hero-content > *:nth-child(4) { animation-delay: 220ms; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes highlightCard {
+  0% { box-shadow: 0 0 0 0 rgba(108, 76, 224, 0.35); }
+  100% { box-shadow: var(--shadow-hover); }
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .hero, .intro-section, .page-hero, .about-split { grid-template-columns: 1fr; gap: 30px; }
+  .hero-media, .page-hero-media { max-width: 700px; width: 100%; margin: 0 auto; }
+  .about-split-reverse .about-image { order: 0; }
+  .intro-image, .about-image { height: 340px; }
+  .app-layout { grid-template-columns: 1fr; }
+  .app-sidebar { padding: 16px 20px; }
+  .sidebar-logo { margin-bottom: 12px; }
+  .sidebar-links { display: flex; flex-wrap: wrap; gap: 6px; }
+  .sidebar-link { margin: 0; border-left: 0; border-bottom: 3px solid transparent; }
+  .sidebar-link:hover { transform: translateY(-2px); }
+  .sidebar-link-active { border-bottom-color: var(--surface); }
+  .sidebar-footer { display: flex; gap: 8px; margin-top: 12px; padding-top: 12px; }
+  .app-topbar { top: 0; }
+  .job-card-header, .internship-card-header { min-height: 0; }
+}
+
+/* Phone */
+@media (max-width: 640px) {
+  .main-nav { align-items: flex-start; padding: 12px 16px; }
+  .nav-links { width: 100%; gap: 4px; }
+  .nav-link { padding: 7px 10px; font-size: 14px; }
+  .nav-logo-image { width: 34px; height: 34px; }
+  .nav-logo-text { font-size: 19px; }
+  main > section { padding: 42px 18px; }
+  .hero { padding-top: 48px; }
+  .hero-title, .page-hero-title { font-size: 35px; letter-spacing: -0.025em; }
+  .section-title { font-size: 26px; }
+  .hero-description, .page-hero-text, .section-description { font-size: 16px; }
+  .hero-actions, .cta-actions, .form-actions { display: grid; grid-template-columns: 1fr; width: 100%; }
+  .hero-actions .button, .cta-actions .button { width: 100%; }
+  .intro-image, .about-image, .page-hero-image { height: 240px; }
+  .cta-image, .page-banner-image { height: 190px; }
+  .features-grid, .testimonials-grid, .job-grid, .internship-grid, .career-grid,
+  .career-results-grid, .course-grid, .overview-grid, 
+  .dashboard-grid, .stats-grid, .mission-vision-grid, .solutions-grid, .team-grid,
+  .gallery-row, .checkbox-grid { grid-template-columns: 1fr; }
+  .job-card-actions, .internship-card-actions, .career-result-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .job-card-actions .button, .internship-card-actions .button, .career-result-actions .button { padding-left: 10px; padding-right: 10px; }
+  .app-sidebar { padding: 14px 12px; }
+  .sidebar-links { display: grid; grid-template-columns: 1fr 1fr; }
+  .sidebar-link { font-size: 14px; padding: 9px 10px; }
+  .app-topbar { padding: 14px 18px; }
+  .app-page-title { font-size: 21px; }
+  .topbar-user-name { display: none; }
+  .app-main { padding: 20px 16px; }
+  .app-main > section { padding: 19px; }
+  .search-bar { align-items: stretch; }
+  .search-bar .search-input { flex-basis: 100%; }
+  .search-bar .button { width: 100%; }
+  .filter-panel { display: grid; grid-template-columns: 1fr; align-items: stretch; }
+  .filter-group { width: 100%; }
+  .form-row { align-items: stretch; }
+  .form-row > .form-group { flex-basis: 100%; }
+  .form-row-between { align-items: flex-start; }
+  .auth-main { padding: 24px 14px; justify-content: flex-start; }
+  .auth-card, .auth-legal { padding: 26px 22px; }
+  .profile-header { align-items: flex-start; }
+  .profile-photo { width: 100px; height: 100px; }
+  .pagination-list { flex-wrap: wrap; }
+}
+
+@media (max-width: 390px) {
+  .job-card-actions, .internship-card-actions, .career-result-actions { grid-template-columns: 1fr; }
+}
+
+/* Respect the user's motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+
+/* ===== Full-image visibility =====
+   Natural height keeps every photo in proportion at every screen size.
+   Contain shows the complete image instead of cropping it with cover. */
+.hero-image, .intro-image, .cta-image, .page-hero-image,
+.about-image, .page-banner-image, .gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  align-self: center;
+}
+
+/* Keep wide photos comfortably sized without cutting off their edges. */
+.page-banner { width: 100%; max-width: 880px; margin-inline: auto; }
+.cta-image { max-width: 900px; margin-inline: auto; }
+
+/* Rounded squares keep the whole portrait visible, including its corners. */
+.testimonial-avatar, .topbar-avatar, .profile-summary-photo,
+.profile-photo, .team-photo {
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+/* Keep card and button transitions, but do not zoom photos into clipped frames. */
+.gallery-item:hover img, .page-banner:hover .page-banner-image {
+  transform: none;
+}
+
+/* Keep metadata, history and result headings inside their containers. */
+.career-result-header { flex-wrap: wrap; }
+.career-result-header > :first-child { min-width: 0; flex: 1 1 160px; }
+.history-item { flex-wrap: wrap; }
+.priority-item { flex-wrap: wrap; }
+.priority-item p { flex: 1 1 150px; min-width: 0; margin: 0; }
+.application-stats { display: block; }
+.application-stats .stats-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+@media (max-width: 640px) {
+  .app-topbar { gap: 12px; }
+  .app-page-title { min-width: 0; }
+  .topbar-user { flex-shrink: 0; }
+  .application-stats .stats-grid { grid-template-columns: 1fr; }
+}
