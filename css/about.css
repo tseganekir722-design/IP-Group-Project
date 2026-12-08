@@ -1,0 +1,35 @@
+/* CareerPath AI — page-specific styles for about.html.
+   Shared styles: common.css, responsive.css and footer.css. */
+
+/* ===== About page ===== */
+.page-hero { display: flex; align-items: center; gap: 44px; padding-top: 64px; }
+.page-hero-content { flex: 1 1 52%; }
+.page-hero-media { flex: 1 1 48%; }
+.page-hero-title { font-size: 42px; margin: 16px 0; }
+.page-hero-text { font-size: 18px; color: var(--muted); }
+.page-hero-image { display: block; width: 100%; height: 380px; object-fit: cover; border-radius: 18px; box-shadow: 0 20px 44px rgba(19, 35, 91, 0.22); }
+.about-split { display: flex; align-items: center; gap: 44px; }
+.about-split-reverse { flex-direction: row-reverse; }
+.about-image { flex: 0 0 45%; width: 45%; height: 340px; object-fit: cover; border-radius: 18px; }
+.about-text { flex: 1; }
+.about-text p { color: #3a3f60; }
+.mission-vision-grid, .solutions-grid, .team-grid, .gallery-row { display: flex; flex-wrap: wrap; gap: 20px; }
+.mv-card { flex: 1 1 340px; background-color: var(--navy); color: #e6e8f5; border-radius: 16px; padding: 28px; }
+.mv-title { color: var(--surface); font-size: 22px; }
+.solution-card { flex: 1 1 300px; background-color: var(--surface); border: 1px solid var(--border); border-top: 5px solid var(--violet); border-radius: 14px; padding: 22px; }
+.solution-title { font-size: 19px; }
+.solution-card p { color: var(--muted); margin: 0; }
+.benefit-item { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--border); position: relative; }
+.benefit-item::before { content: "\2713"; position: absolute; left: 0; color: var(--violet); font-weight: 800; }
+.gallery-item { flex: 1 1 300px; background-color: var(--surface); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(19, 35, 91, 0.08); }
+.gallery-item img { display: block; width: 100%; height: 220px; object-fit: cover; }
+.gallery-item figcaption { padding: 14px 18px; font-weight: 700; color: var(--navy); }
+.team-card { flex: 1 1 190px; background-color: var(--surface); border-radius: 16px; padding: 24px 16px; text-align: center; border: 1px solid var(--border); }
+.team-photo { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 14px auto; border: 4px solid var(--violet-soft); }
+.team-name { font-size: 18px; margin-bottom: 4px; }
+.team-role { color: var(--violet); font-weight: 600; margin: 0; }
+.cta-section { text-align: center; background-color: var(--violet-soft); border-radius: 22px; margin-bottom: 20px !important; }
+.cta-title { font-size: 30px; }
+.cta-text { color: var(--muted); }
+.cta-actions { justify-content: center; }
+
